@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORGE VISION</title>
+  <link rel="shortcut icon" href="file_00000000c0447243b6e17f92d79daeb2.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 5h18v14H3zM7 5v4m5-4v4m5-4v4M3 10h18" />
+          </svg>
+        </span>
+        <span class="brand-name">FORGE VISION</span>
+        <span class="brand-tag">Learn</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-link active" data-screen="learn">Learn</button>
+        <button class="nav-link" data-screen="catalog">Catalog</button>
+        <button class="nav-link" data-screen="dashboard">Dashboard</button>
+        <button class="nav-link" data-screen="portfolio">Portfolio</button>
+      </nav>
+
+      <button class="avatar-button" aria-label="Account">
+        <span class="avatar-ring"></span>
+        <span class="avatar-core"></span>
+      </button>
+    </header>
+
+    <main class="screen-stack">
+      <section class="screen active" id="screen-learn">
+        <section class="hero hero-learn">
+          <div class="hero-corners" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="recording-indicator">REC 00:04:12:08</div>
+          <div class="hero-copy">
+            <div class="status-pill">Enrollment Open</div>
+            <h1 data-hero-copy="MASTER THE FORGE PERSPECTIVE">MASTER THE <span>FORGE</span> PERSPECTIVE</h1>
+            <p>
+              A high-fidelity academy for aspiring cinematographers. Learn technical precision
+              and creative artistry through professional-grade film modules.
+            </p>
+            <div class="hero-actions">
+              <button class="button button-primary">Start Learning</button>
+              <button class="button button-secondary">View Trailer</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section centered-section">
+          <p class="eyebrow">Curated <span>Learning Tracks</span></p>
+          <p class="section-intro">Tailored education for every stage of the cinematic journey.</p>
+          <div class="feature-grid feature-grid-hero">
+            <article class="feature-card large-card">
+              <div class="image-frame camera-visual"></div>
+              <div class="feature-copy">
+                <p class="feature-tag">Professional Grade</p>
+                <h2>Adult Masterclass</h2>
+                <p>
+                  Advanced techniques in color grading, lens selection, and high-budget production
+                  management.
+                </p>
+                <a href="#" class="text-link">Explore Curriculum</a>
+              </div>
+            </article>
+
+            <article class="feature-card narrow-card portrait-visual">
+              <div class="feature-copy">
+                <p class="feature-tag">Ages 12-30</p>
+                <h2>Forge Youth Program</h2>
+                <p>
+                  Building the foundations of storytelling and camera handling for the next generation of Forge talent.
+                </p>
+                <a href="#" class="text-link">Learn More</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Featured <span>Modules</span></p>
+              <p class="section-intro align-left">
+                Technical deep-dives into specific cinematographic disciplines.
+              </p>
+            </div>
+            <a href="#" class="text-link">View Full Catalog</a>
+          </div>
+
+          <div class="module-grid">
+            <article class="module-card module-card-text">
+              <span class="module-badge">4.5 Hours</span>
+              <div class="module-poster text-poster">
+                <div class="poster-kicker">Course 1</div>
+                <div class="poster-title">Safe for work</div>
+                <div class="poster-number">1</div>
+              </div>
+              <h3>Dramatic Lighting Theory</h3>
+              <p>Master the use of shadows and highlights to create emotional depth in any scene.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-badge">8.0 Hours</span>
+              <div class="module-poster device-poster"></div>
+              <h3>Visual Storytelling &amp; Color</h3>
+              <p>The psychological impact of color palette techniques in modern cinema.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="newsletter-panel">
+            <div class="newsletter-copy">
+              <h2>Stay in Focus</h2>
+              <p>
+                Receive weekly breakdowns of cinematic shots, equipment reviews, and academy updates
+                directly to your inbox.
+              </p>
+            </div>
+            <form class="newsletter-form" id="newsletter-form">
+              <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+              <button type="submit" class="button button-primary compact-button">Subscribe</button>
+            </form>
+          </div>
+        </section>
+      </section>
+
+      <section class="screen" id="screen-catalog">
+        <section class="catalog-layout">
+          <div class="catalog-header">
+            <div>
+              <h1>Course Catalog</h1>
+              <p>
+                Access our complete library of technical cinematography and directing masterclasses.
+              </p>
+            </div>
+            <label class="search-field">
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M11 19a8 8 0 1 1 5.292-14.01A8 8 0 0 1 11 19Zm10 2-5.2-5.2" />
+                </svg>
+              </span>
+              <input type="search" placeholder="Search masterclasses">
+            </label>
+          </div>
+
+          <div class="chip-row">
+            <button class="chip active">All Courses</button>
+            <button class="chip">Cinematography</button>
+            <button class="chip">Directing</button>
+            <button class="chip">Youth Program</button>
+            <button class="chip">Advanced Tech</button>
+            <button class="chip">Post-Production</button>
+          </div>
+
+          <div class="catalog-grid">
+            <article class="course-card">
+              <div class="course-thumb lens-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Advanced</span><span>Optics</span></div>
+                <h2>Mastering the Lens</h2>
+                <p>A technical deep-dive into focal lengths, sensor coverage, and the craft of composition.</p>
+                <div class="course-meta"><span>12 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb lighting-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Intermediate</span><span>Lighting</span></div>
+                <h2>Lighting Fundamentals</h2>
+                <p>Learn to shape light using the three-point system, modifiers, and color temperature.</p>
+                <div class="course-meta"><span>8 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb crane-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Beginner</span><span>Youth</span></div>
+                <h2>Visual Storytelling</h2>
+                <p>Our introductory program for young creators focused on composition and motion.</p>
+                <div class="course-meta"><span>15 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb grading-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Advanced</span><span>Grading</span></div>
+                <h2>Advanced Color Theory</h2>
+                <p>Professional color grading workflows using DaVinci Resolve for narrative continuity.</p>
+                <div class="course-meta"><span>20 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb actors-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Master</span><span>Directing</span></div>
+                <h2>Directing Actors</h2>
+                <p>Mastering the psychological aspects of working with talent to extract nuanced performances.</p>
+                <div class="course-meta"><span>18 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-thumb writing-thumb"></div>
+              <div class="course-body">
+                <div class="course-labels"><span>Beginner</span><span>Writing</span></div>
+                <h2>Script to Screen</h2>
+                <p>Understanding the transition from written word to visual language and shot planning.</p>
+                <div class="course-meta"><span>10 Hours</span><button class="button card-button">Enroll Now</button></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="pagination">
+            <button class="page-arrow" aria-label="Previous page">&lsaquo;</button>
+            <button class="page-number active">1</button>
+            <button class="page-number">2</button>
+            <button class="page-number">3</button>
+            <button class="page-arrow" aria-label="Next page">&rsaquo;</button>
+          </div>
+        </se initction>
+      </section>
+
+      <section class="screen" id="screen-dashboard">
+        <section class="dashboard-layout">
+          <div class="dashboard-main">
+            <h1>Welcome Back, <span>visionary.</span></h1>
+            <p class="lead">
+              Your eye for lighting is improving. Ready to finish the Masterclass on Anamorphic Lenses today?
+            </p>
+
+            <div class="dashboard-grid">
+              <aside class="badge-panel">
+                <div class="panel-head">
+                  <h2>Badges Earned</h2>
+                  <div class="metric-pair"><span>4</span><span>12</span></div>
+                </div>
+                <div class="badge-grid">
+                  <article class="badge-card"><span class="badge-icon">&#9733;</span><span>First Frame</span></article>
+                  <article class="badge-card"><span class="badge-icon">&#9728;</span><span>Gaffer Pro</span></article>
+                  <article class="badge-card"><span class="badge-icon">&#9638;</span><span>Reel Starter</span></article>
+                  <article class="badge-card muted"><span class="badge-icon">&#8962;</span><span>Colorist</span></article>
+                </div>
+              </aside>
+
+              <section class="progress-panel">
+                <h2>Courses in Progress</h2>
+                <article class="progress-card">
+                  <div class="progress-thumb rig-thumb"></div>
+                  <div class="progress-copy">
+                    <div class="progress-head">
+                      <h3>Cinematography Masterclass</h3>
+                      <span>75%</span>
+                    </div>
+                    <div class="progress-bar"><span style="width: 75%"></span></div>
+                    <p>Next: Module 8 - High Dynamic Range</p>
+                  </div>
+                </article>
+                <article class="progress-card compact">
+                  <div class="progress-thumb slate-thumb"></div>
+                  <div class="progress-copy">
+                    <div class="progress-head">
+                      <h3>Lighting for Narrative</h3>
+                      <span>30%</span>
+                    </div>
+                    <div class="progress-bar"><span style="width: 30%"></span></div>
+                    <p>Next: Module 3 - Three-Point Setup</p>
+                  </div>
+                </article>
+              </section>
+            </div>
+
+            <div class="reel-row">
+              <aside class="activity-panel">
+                <h2>Activity Log</h2>
+                <ul>
+                  <li>Completed 'Color Grading Fundamentals' <span>2 hours ago</span></li>
+                  <li>Uploaded 'Night Scene' to Portfolio <span>Yesterday</span></li>
+                </ul>
+              </aside>
+
+              <section class="reel-panel">
+                <div class="panel-head">
+                  <h2>My Reel</h2>
+                  <button class="button button-primary compact-button">Upload Work</button>
+                </div>
+                <div class="reel-grid">
+                  <article class="reel-card neon-thumb">
+                    <div class="reel-overlay">
+                      <h3>Neon Shadows Experiment</h3>
+                      <span>4:3 Aspect</span>
+                    </div>
+                  </article>
+                  <article class="reel-card eye-thumb">
+                    <div class="reel-overlay">
+                      <h3>The Gaze Portrait Study</h3>
+                      <span>Anamorphic</span>
+                    </div>
+                  </article>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="screen" id="screen-portfolio">
+        <section class="portfolio-layout">
+          <div class="video-stage">
+            <div class="rec-badge">REC</div>
+            <button class="play-button" id="play-toggle" aria-label="Play lesson"></button>
+            <div class="timeline"></div>
+            <div class="controls">
+              <div class="control-group">
+                <button class="control-dot" aria-label="Rewind"></button>
+                <button class="control-dot" aria-label="Pause"></button>
+                <button class="control-dot" aria-label="Forward"></button>
+              </div>
+              <span class="time-readout" id="time-readout">12:45 / 45:00</span>
+              <span class="settings-readout">ISO 800&nbsp;&nbsp;F2.8&nbsp;&nbsp;24 FPS</span>
+              <div class="control-group">
+                <button class="control-dot square" aria-label="Stop"></button>
+                <button class="control-dot gear" aria-label="Settings"></button>
+                <button class="control-dot frame" aria-label="Fullscreen"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-header">
+            <p class="feature-tag">Module 04 - Cinematography Basics</p>
+            <h1>Mastering the Fresnel: Light Fall-off and Texture</h1>
+            <p>
+              In this lesson, we explore the physics of light using classic fresnel lenses. We break
+              down the inverse square law and how to use it to create professional depth in your scenes.
+            </p>
+          </div>
+
+          <div class="lesson-grid">
+            <article class="info-card">
+              <h2>Key Objectives</h2>
+              <ul>
+                <li>Understanding Fresnel lens mechanics.</li>
+                <li>Measuring light intensity with a meter.</li>
+                <li>Manipulating barn doors for precise cuts.</li>
+              </ul>
+            </article>
+
+            <article class="info-card">
+              <h2>Pro Tip</h2>
+              <p>
+                &ldquo;The edge of your light is where the story lives. Never point the hot spot directly at
+                your talent; use the spill to create naturalistic texture.&rdquo;
+              </p>
+            </article>
+          </div>
+
+          <div class="assignment-bar">
+            <div>
+              <h2>Module Assignment</h2>
+              <p>Submit your 3-point lighting setup video for review (Max 200MB).</p>
+            </div>
+            <button class="button button-primary assignment-button">Submit Assignment</button>
+          </div>
+
+          <section class="next-lessons">
+            <div class="panel-head">
+              <h2>Next Lessons</h2>
+              <span>4 / 12 Complete</span>
+            </div>
+
+            <div class="lesson-list">
+              <article class="lesson-item active">
+                <div class="lesson-thumb"></div>
+                <div>
+                  <p>Now Playing</p>
+                  <h3>Mastering the Fresnel</h3>
+                </div>
+              </article>
+              <article class="lesson-item">
+                <div class="lesson-thumb neon-mini"></div>
+                <div>
+                  <p>Lesson 05 - 32 min</p>
+                  <h3>Color Contrast in Night Shoots</h3>
+                </div>
+              </article>
+              <article class="lesson-item">
+                <div class="lesson-thumb anamorphic-mini"></div>
+                <div>
+                  <p>Lesson 06 - 18 min</p>
+                  <h3>Anamorphic Lenses vs. Spherical</h3>
+                </div>
+              </article>
+              <article class="lesson-item">
+                <div class="lesson-thumb motion-mini"></div>
+                <div>
+                  <p>Lesson 07 - 45 min</p>
+                  <h3>Dynamic Camera Movement</h3>
+                </div>
+              </article>
+            </div>
+
+            <button class="button button-secondary full-width-button">View Full Curriculum</button>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>FORGE VISION ACADEMY</strong>
+        <p>&copy; 2026 FORGE VISION ACADEMY. ALL RIGHTS RESERVED.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Contact</a>
+      </nav>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
